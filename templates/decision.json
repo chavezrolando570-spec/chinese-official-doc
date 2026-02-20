@@ -1,0 +1,12 @@
+{
+  "name": "决定模板",
+  "type": "decision",
+  "description": "适用于对重要事项作出决策和部署",
+  "required": ["title", "body"],
+  "optional": ["org", "docNumber", "signer", "date", "ccOrg"],
+  "structure": {
+    "header": ["orgTitle", "docNumber"],
+    "body": ["title", "mainOrg", "body"],
+    "footer": ["org", "date", "ccOrg", "printInfo"]
+  }
+}

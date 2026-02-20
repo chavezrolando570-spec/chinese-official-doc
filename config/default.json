@@ -1,0 +1,95 @@
+{
+  "version": "1.0.0",
+  "standard": "GB/T 9704-2012",
+  "paper": {
+    "type": "A4",
+    "width": 210,
+    "height": 297,
+    "unit": "mm"
+  },
+  "margins": {
+    "top": 37,
+    "bottom": 35,
+    "left": 28,
+    "right": 26,
+    "unit": "mm"
+  },
+  "fonts": {
+    "orgTitle": {
+      "name": "小标宋体",
+      "family": "SimSun",
+      "size": 72,
+      "color": "FF0000",
+      "bold": true
+    },
+    "title": {
+      "name": "小标宋体",
+      "family": "SimSun",
+      "size": 44,
+      "bold": true
+    },
+    "docNumber": {
+      "name": "仿宋体",
+      "family": "SimKai",
+      "size": 32
+    },
+    "body": {
+      "name": "仿宋体",
+      "family": "SimKai",
+      "size": 32
+    },
+    "recipient": {
+      "name": "仿宋体",
+      "family": "SimKai",
+      "size": 32
+    },
+    "signer": {
+      "name": "仿宋体",
+      "family": "SimKai",
+      "size": 32
+    },
+    "attachment": {
+      "name": "黑体",
+      "family": "SimHei",
+      "size": 32
+    },
+    "cc": {
+      "name": "仿宋体",
+      "family": "SimKai",
+      "size": 28
+    },
+    "pageNumber": {
+      "name": "Times New Roman",
+      "family": "Times New Roman",
+      "size": 28
+    }
+  },
+  "spacing": {
+    "titleBefore": 480,
+    "titleAfter": 320,
+    "bodyLine": 28,
+    "paragraphBefore": 0,
+    "paragraphAfter": 0,
+    "unit": "磅"
+  },
+  "indent": {
+    "firstLine": 2,
+    "unit": "字符"
+  },
+  "elements": {
+    "secret": {
+      "values": ["绝密", "机密", "秘密"],
+      "format": "密级：{value}",
+      "font": "黑体",
+      "size": 32,
+      "color": "FF0000"
+    },
+    "urgency": {
+      "values": ["特提", "特急", "加急", "平急"],
+      "format": "紧急程度：{value}",
+      "font": "黑体",
+      "size": 32,
+      "color": "FF0000"
+    }
+  }
+}

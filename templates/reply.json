@@ -1,0 +1,12 @@
+{
+  "name": "批复模板",
+  "type": "reply",
+  "description": "适用于答复下级机关的请示事项",
+  "required": ["title", "mainOrg", "body"],
+  "optional": ["org", "docNumber", "signer", "date"],
+  "structure": {
+    "header": ["orgTitle", "docNumber", "signer"],
+    "body": ["title", "mainOrg", "body"],
+    "footer": ["org", "date"]
+  }
+}

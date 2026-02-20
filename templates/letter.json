@@ -1,0 +1,12 @@
+{
+  "name": "函模板",
+  "type": "letter",
+  "description": "适用于不相隶属机关之间商洽工作",
+  "required": ["title", "body"],
+  "optional": ["org", "docNumber", "signer", "date", "ccOrg"],
+  "structure": {
+    "header": ["orgTitle", "docNumber"],
+    "body": ["title", "mainOrg", "body"],
+    "footer": ["org", "date", "ccOrg", "printInfo"]
+  }
+}

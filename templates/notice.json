@@ -1,0 +1,18 @@
+{
+  "name": "通知模板",
+  "type": "notice",
+  "description": "适用于传达要求下级机关执行的事项",
+  "required": ["title", "mainOrg", "body"],
+  "optional": ["org", "docNumber", "signer", "date", "attachment", "ccOrg", "remark"],
+  "structure": {
+    "header": ["orgTitle", "docNumber", "signer", "secret", "urgency"],
+    "body": ["title", "mainOrg", "body", "attachment"],
+    "footer": ["org", "date", "remark", "ccOrg", "printInfo"]
+  },
+  "defaultFormat": {
+    "font": "SimKai",
+    "titleSize": 44,
+    "bodySize": 32,
+    "ccSize": 28
+  }
+}

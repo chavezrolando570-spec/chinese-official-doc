@@ -1,0 +1,12 @@
+{
+  "name": "报告模板",
+  "type": "report",
+  "description": "适用于向上级机关汇报工作",
+  "required": ["title", "body"],
+  "optional": ["org", "docNumber", "signer", "date", "ccOrg"],
+  "structure": {
+    "header": ["orgTitle", "docNumber", "signer", "secret", "urgency"],
+    "body": ["title", "mainOrg", "body"],
+    "footer": ["org", "date", "ccOrg", "printInfo"]
+  }
+}
